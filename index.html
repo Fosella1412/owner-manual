@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Audio | Owner's Manual</title>
+    <!-- Google Fonts: Outfit for a modern, automotive feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for sleek, modern icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Design Element -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <i class="ph ph-car-profile"></i>
+                <h2>Display Audio</h2>
+                <span class="subtitle">Owner's Manual</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#quick-start" class="active"><i class="ph ph-lightning"></i> Quick Start</a></li>
+                <li><a href="#bluetooth"><i class="ph ph-bluetooth"></i> Bluetooth Pairing</a></li>
+                <li><a href="#smartphone"><i class="ph ph-device-mobile"></i> Smartphone Projection</a></li>
+                <li><a href="#audio"><i class="ph ph-speaker-hifi"></i> Audio Controls</a></li>
+                <li><a href="#navigation"><i class="ph ph-map-trifold"></i> Navigation System</a></li>
+                <li><a href="#settings"><i class="ph ph-gear"></i> Vehicle Settings</a></li>
+                <li><a href="#troubleshooting"><i class="ph ph-wrench"></i> Troubleshooting</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+                <div class="search-bar">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search the manual...">
+                </div>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="ph ph-moon" id="theme-icon"></i>
+                </button>
+            </header>
+
+            <!-- Content Sections -->
+            <div class="scroll-container">
+                <section id="quick-start" class="content-section">
+                    <div class="section-badge">Section 1</div>
+                    <h1>Quick Start Guide</h1>
+                    <p class="lead">Welcome to your new Display Audio system. Get up and running in minutes.</p>
+                    
+                    <div class="card-grid">
+                        <div class="info-card">
+                            <div class="card-icon"><i class="ph ph-power"></i></div>
+                            <h3>Powering On</h3>
+                            <p>Turn the ignition to ON or ACC. The Display Audio system will boot up automatically. Press the volume knob to manually turn the display on or off.</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="card-icon"><i class="ph ph-hand-tap"></i></div>
+                            <h3>Touch Interface</h3>
+                            <p>Navigate menus by tapping, swiping, or pinching on the high-resolution touchscreen. The home button always returns you to the main menu.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="bluetooth" class="content-section">
+                    <div class="section-badge">Section 2</div>
+                    <h1>Bluetooth Pairing</h1>
+                    <p class="lead">Connect your device for hands-free calling and audio streaming.</p>
+                    
+                    <div class="steps-container">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Enable Bluetooth on your device</h4>
+                                <p>Ensure Bluetooth is turned on and your device is set to discoverable mode.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Open Phone Settings on Display</h4>
+                                <p>Navigate to <strong>Settings > Connections > Bluetooth > Add New Device</strong>.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Select Vehicle</h4>
+                                <p>Select your vehicle's name (e.g., "Car Multimedia") from the list on your phone.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Confirm PIN</h4>
+                                <p>Verify that the PIN shown on your phone matches the PIN on the vehicle display, then tap "Pair".</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="smartphone" class="content-section">
+                    <div class="section-badge">Section 3</div>
+                    <h1>Smartphone Projection</h1>
+                    <p class="lead">Seamlessly integrate your smartphone using Apple CarPlay or Android Auto.</p>
+                    
+                    <div class="feature-box">
+                        <div class="feature-header">
+                            <i class="ph ph-apple-logo"></i>
+                            <h3>Apple CarPlay</h3>
+                        </div>
+                        <p>Connect your iPhone using a certified USB cable or via wireless connection (if supported). Approve the connection prompt on your iPhone to mirror compatible apps on the display.</p>
+                    </div>
+
+                    <div class="feature-box">
+                        <div class="feature-header">
+                            <i class="ph ph-android-logo"></i>
+                            <h3>Android Auto</h3>
+                        </div>
+                        <p>Connect your compatible Android device via USB. Ensure the Android Auto app is installed and updated on your phone. Follow the on-screen prompts to complete setup.</p>
+                    </div>
+                </section>
+
+                <section id="audio" class="content-section">
+                    <div class="section-badge">Section 4</div>
+                    <h1>Audio Controls</h1>
+                    <p class="lead">Adjust sound settings for the perfect listening experience.</p>
+                    
+                    <div class="info-card wide">
+                        <h3>Equalizer & Sound Stage</h3>
+                        <p>Access advanced audio controls by navigating to <strong>Settings > Sound</strong>. Here you can adjust Bass, Mid, and Treble. You can also drag the focal point to adjust the fader/balance for front or rear passengers.</p>
+                    </div>
+                </section>
+                
+                <section id="navigation" class="content-section">
+                    <div class="section-badge">Section 5</div>
+                    <h1>Navigation System</h1>
+                    <p class="lead">Find your way with the built-in GPS navigation.</p>
+                    <p>To enter a destination, tap the search bar on the map screen. You can search by address, point of interest (POI), or coordinates. Use the pinch-to-zoom gesture on the map to get a closer look at your route.</p>
+                </section>
+
+                <section id="settings" class="content-section">
+                    <div class="section-badge">Section 6</div>
+                    <h1>Vehicle Settings</h1>
+                    <p class="lead">Customize the Display Audio and vehicle preferences.</p>
+                    <ul class="settings-list">
+                        <li><strong>Display:</strong> Adjust brightness, contrast, and blue light filters.</li>
+                        <li><strong>Vehicle:</strong> Configure door locks, lighting timers, and driver assist features.</li>
+                        <li><strong>System:</strong> Update software via Wi-Fi and view system information.</li>
+                    </ul>
+                </section>
+
+                <footer class="manual-footer">
+                    <p>&copy; 2026 Vehicle Manufacturer. All rights reserved.</p>
+                    <p>Information provided in this manual is subject to change without notice.</p>
+                </footer>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
